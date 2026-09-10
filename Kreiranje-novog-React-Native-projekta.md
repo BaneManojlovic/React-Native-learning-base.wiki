@@ -2,6 +2,16 @@
 
 ## Uraditi sledece korake i izvrsiti sledece komande:
 
+1. Pozicionirati se u Folder na Mac-u u kome zelis da napravis projekat, npr: cd Desktop, cd LearnRN
+2. U terminalu izvrsiti sledecu komandu:
+
+`      npx create-expo-app --template blank ExpoRNProject`
+
+3. Nakon toga potvrditi na "Y" da zelis da se instalacija nastavi
+4. Nakon toga, sve se samo odradi.
+
+## Primer:
+
 branislavmanojlovic@ALPHA-PC-5756 Desktop % 
 branislavmanojlovic@ALPHA-PC-5756 Desktop % cd LearnRN
 branislavmanojlovic@ALPHA-PC-5756 LearnRN % 
